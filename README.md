@@ -1,0 +1,2 @@
+# wnotes
+weekly notes app
